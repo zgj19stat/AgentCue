@@ -1,0 +1,160 @@
+[
+  {
+    "round": "R1",
+    "arm": "pro",
+    "repaired_tasks": [
+      "H-072"
+    ],
+    "peer_reads": 842,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R1",
+    "arm": "base",
+    "repaired_tasks": [
+      "H-072",
+      "H-096",
+      "H-038"
+    ],
+    "peer_reads": 984,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R1",
+    "arm": "history",
+    "repaired_tasks": [
+      "H-072",
+      "H-086"
+    ],
+    "peer_reads": 821,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R2",
+    "arm": "pro",
+    "repaired_tasks": [
+      "H-089",
+      "H-047",
+      "H-039"
+    ],
+    "peer_reads": 767,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R2",
+    "arm": "base",
+    "repaired_tasks": [
+      "H-030",
+      "H-012",
+      "H-041"
+    ],
+    "peer_reads": 1098,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R2",
+    "arm": "history",
+    "repaired_tasks": [],
+    "peer_reads": 832,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R3",
+    "arm": "pro",
+    "repaired_tasks": [
+      "H-025",
+      "H-068",
+      "H-040",
+      "H-060"
+    ],
+    "peer_reads": 834,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R3",
+    "arm": "base",
+    "repaired_tasks": [
+      "H-068",
+      "H-040"
+    ],
+    "peer_reads": 928,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R3",
+    "arm": "history",
+    "repaired_tasks": [
+      "H-040",
+      "H-068"
+    ],
+    "peer_reads": 904,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R4",
+    "arm": "pro",
+    "repaired_tasks": [
+      "H-087",
+      "H-070",
+      "H-033",
+      "H-029",
+      "H-051"
+    ],
+    "peer_reads": 851,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R4",
+    "arm": "base",
+    "repaired_tasks": [
+      "H-087",
+      "H-004",
+      "H-092",
+      "H-039"
+    ],
+    "peer_reads": 1030,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R4",
+    "arm": "history",
+    "repaired_tasks": [
+      "H-087",
+      "H-012",
+      "H-039"
+    ],
+    "peer_reads": 981,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R5",
+    "arm": "pro",
+    "repaired_tasks": [
+      "H-037",
+      "H-025",
+      "H-033"
+    ],
+    "peer_reads": 908,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R5",
+    "arm": "base",
+    "repaired_tasks": [
+      "H-058",
+      "H-066"
+    ],
+    "peer_reads": 1019,
+    "continuation_sessions": 192
+  },
+  {
+    "round": "R5",
+    "arm": "history",
+    "repaired_tasks": [
+      "H-037",
+      "H-054"
+    ],
+    "peer_reads": 1008,
+    "continuation_sessions": 192
+  }
+]

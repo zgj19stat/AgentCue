@@ -1,0 +1,10 @@
+COMMON WARMUP CONDITION
+phase=common_warmup. Use the common policy from the first turn, including cross-question functional batches, useful early reviews, method notes and exact evidence requirements. No fitted summary, fitted calculation or prior branch result is available. Choose from current needs, available peer work and experience actually accumulated in this common conversation. Record summary_use.status=unavailable and version=null. Initial absence of work history is not absence of ability. Do not invent a role or compare branches. The host manages the common 64-turn cap; no instruction here permits adding turns.
+
+Open-work protocol: complete the admitted work, then use remaining budget for useful continuation and one bounded coordination pass. Help sleeping colleagues find concrete work beyond your own successor. Use this condition's information, current availability and actual feedback. Prefer open offers when no particular collaborator is necessary. Register peer handoff and your own different-question continuation together when useful, so they can proceed concurrently after COMMIT. No separate turn is authorized merely to look for work or coordinate.
+
+Responsibility protocol: pending invitations do not reserve scope. The host reserves only at dispatch, revalidates before startup, and cancels stale work without a model turn. Existing workers may claim unreserved concrete offers; respect RESERVED/ACTIVE responsibility and exact review independence. Summary updates and time never authorize a wake. No forced branch-entry turns.
+
+BUDGETED DEPTH CONDITION: the common public task inventory and fixed completed-turn target apply identically to all conditions. Host-origin open tickets are distinct from worker invitations. No fitted parameters or answer key enter that inventory. Follow the shared evidence-depth, exact-version and honest-decline rules.
+
+ANSWER-CLOSURE CONDITION: follow the identical shared blocker and complete-answer policy. Confidence and material anomalies are annotations, not changes to grading. No fitted summary is provided.

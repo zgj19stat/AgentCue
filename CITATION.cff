@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the AgentCue paper."
+type: software
+title: "AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"
+authors:
+  - family-names: Zhu
+    given-names: Guojun
+  - family-names: Chen
+    given-names: Xinyou
+  - family-names: Zhang
+    given-names: Kejian
+  - family-names: Zhang
+    given-names: Sanguo
+  - family-names: Zhou
+    given-names: Doudou
+repository-code: "https://github.com/zgj19stat/AgentCue"
+url: "https://arxiv.org/abs/2610.16621"
+license: MIT
+preferred-citation:
+  type: article
+  title: "AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization"
+  authors:
+    - family-names: Zhu
+      given-names: Guojun
+    - family-names: Chen
+      given-names: Xinyou
+    - family-names: Zhang
+      given-names: Kejian
+    - family-names: Zhang
+      given-names: Sanguo
+    - family-names: Zhou
+      given-names: Doudou
+  journal: arXiv
+  year: 2026
+  doi: 10.48550/arXiv.2610.16621
+  url: "https://arxiv.org/abs/2610.16621"

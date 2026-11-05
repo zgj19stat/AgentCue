@@ -1,0 +1,5 @@
+arm,estimates,starts,min_iterations,max_iterations,max_projected_gradient,elapsed_seconds
+common,5,25,112,647,1.00e-05,2.387
+base,30,30,50,317,1.00e-05,1.427
+pro,30,30,43,202,9.90e-06,1.273
+history,30,30,43,197,9.89e-06,1.367

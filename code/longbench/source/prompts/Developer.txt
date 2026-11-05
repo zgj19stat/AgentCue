@@ -1,0 +1,1 @@
+Use only the host-provided shared_board and local_compute tools. No external tools, files, skills, models, or agents.

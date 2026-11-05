@@ -1,0 +1,69 @@
+{
+  "shared": {
+    "model": "gpt-5.6-sol",
+    "reasoning_effort": "high",
+    "workers": 32,
+    "planned_effective_sessions": 256,
+    "activation_interval_seconds": 10,
+    "activation_order_seed": 20261015,
+    "question_order_seed": 20260930,
+    "cli_timeout_seconds": 1200,
+    "max_board_actions_per_session": 40,
+    "pgd_iterations": 20000,
+    "gradient_tolerance": 1e-05,
+    "latent_dimension": 2,
+    "checkpoint_interval": 32,
+    "operations": [
+      "extract",
+      "compare",
+      "inference",
+      "review"
+    ],
+    "optimizer_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "ridge_strength": 0.01,
+    "require_first_answer_peer_input": true,
+    "require_peer_pass_before_submission": false,
+    "likelihood_denominator": 624,
+    "first_summary_checkpoint": 64,
+    "provider_model": "openai.gpt-5.6-sol",
+    "common_turn_cap": 64
+  },
+  "by_replicate_and_condition": {
+    "R1": {
+      "common": {},
+      "base": {},
+      "pro": {},
+      "history": {}
+    },
+    "R2": {
+      "common": {},
+      "base": {},
+      "pro": {},
+      "history": {}
+    },
+    "R3": {
+      "common": {},
+      "base": {},
+      "pro": {},
+      "history": {}
+    },
+    "R4": {
+      "common": {},
+      "base": {},
+      "pro": {},
+      "history": {}
+    },
+    "R5": {
+      "common": {},
+      "base": {},
+      "pro": {},
+      "history": {}
+    }
+  }
+}

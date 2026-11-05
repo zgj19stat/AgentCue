@@ -1,0 +1,87 @@
+[
+  {
+    "file": "licenses/fate-h.txt",
+    "url": "https://github.com/frenzymath/FATE-H/blob/17967b3118082adfba7c5a5fc03b5f4a53717b59/LICENSE",
+    "git_blob_sha": "cf141d0f3931b386a8985f98cf14af18320608d2"
+  },
+  {
+    "file": "licenses/mathlib.txt",
+    "url": "https://github.com/leanprover-community/mathlib4/blob/8f9d9cff6bd728b17a24e163c9402775d9e6a365/LICENSE",
+    "git_blob_sha": "8dada3edaf50dbc082c9a125058f25def75e625a"
+  },
+  {
+    "file": "licenses/deep-swe.txt",
+    "url": "https://github.com/datacurve-ai/deep-swe/blob/main/LICENSE",
+    "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+  },
+  {
+    "file": "licenses/longbench.txt",
+    "url": "https://github.com/THUDM/LongBench/blob/main/LICENSE",
+    "git_blob_sha": "d339461cc5563fa4cc06ed4bc942a37c3e51155b"
+  },
+  {
+    "file": "licenses/upstream/noahbald--oxvg--LICENSE",
+    "url": "https://github.com/noahbald/oxvg/blob/1fd7fab851ecc975e008be0e3e279568ce4e2b51/LICENSE",
+    "git_blob_sha": "973a14f4a41be756d6ad9133268af4b58a35e4c7"
+  },
+  {
+    "file": "licenses/upstream/wasmi-labs--wasmi--LICENSE-APACHE",
+    "url": "https://github.com/wasmi-labs/wasmi/blob/e1f76e285b9ad68a952b7cf5297bbb7ab91e6028/LICENSE-APACHE",
+    "git_blob_sha": "b35f96d23531d1d9108fdbfe418eba812d3f3fb7"
+  },
+  {
+    "file": "licenses/upstream/wasmi-labs--wasmi--LICENSE-MIT",
+    "url": "https://github.com/wasmi-labs/wasmi/blob/e1f76e285b9ad68a952b7cf5297bbb7ab91e6028/LICENSE-MIT",
+    "git_blob_sha": "1399b075915d94e530b1aa7de1938139d713ab31"
+  },
+  {
+    "file": "licenses/upstream/capricorn86--happy-dom--LICENSE",
+    "url": "https://github.com/capricorn86/happy-dom/blob/82a0888cb2c87a6123e05424b528f8e8c9b3e426/LICENSE",
+    "git_blob_sha": "eebd5782b024d2828e9ca3910b100fc281875a00"
+  },
+  {
+    "file": "licenses/upstream/open2b--scriggo--AUTHORS",
+    "url": "https://github.com/open2b/scriggo/blob/11703bb5e02cca28d08fe83ac9a4bdd2e087235e/AUTHORS",
+    "git_blob_sha": "e081508f2612888e1fb50b48381b5cf65f3ff2d4"
+  },
+  {
+    "file": "licenses/upstream/open2b--scriggo--LICENSE",
+    "url": "https://github.com/open2b/scriggo/blob/11703bb5e02cca28d08fe83ac9a4bdd2e087235e/LICENSE",
+    "git_blob_sha": "dd1a5bf7bfb01adb1b45f56a77eaef6ca33d4635"
+  },
+  {
+    "file": "licenses/upstream/dynamodb-toolbox--dynamodb-toolbox--LICENSE",
+    "url": "https://github.com/dynamodb-toolbox/dynamodb-toolbox/blob/1f2a18664f8aded292707fcafb01ff15ea33d3b8/LICENSE",
+    "git_blob_sha": "f64f89dd93a8b8e70de64c3df66fbcce99188172"
+  },
+  {
+    "file": "licenses/upstream/open-policy-agent--opa--LICENSE",
+    "url": "https://github.com/open-policy-agent/opa/blob/1ac64ef1a57a531c2723c59848890b88e816d777/LICENSE",
+    "git_blob_sha": "8f71f43fee3f78649d238238cbde51e6d7055c82"
+  },
+  {
+    "file": "licenses/upstream/boa-dev--boa--LICENSE-MIT",
+    "url": "https://github.com/boa-dev/boa/blob/70409a5052984325dccfdc5f6520818568a81f39/LICENSE-MIT",
+    "git_blob_sha": "d87a9e81ddc8b3e77715796fa28b983c3f9ee4b1"
+  },
+  {
+    "file": "licenses/upstream/boa-dev--boa--LICENSE-UNLICENSE",
+    "url": "https://github.com/boa-dev/boa/blob/70409a5052984325dccfdc5f6520818568a81f39/LICENSE-UNLICENSE",
+    "git_blob_sha": "cf1ab25da0349f84a3fdd40032f0ce99db813b8b"
+  },
+  {
+    "file": "licenses/upstream/numba--numba--LICENSE",
+    "url": "https://github.com/numba/numba/blob/5781334aa654972fdc749003e7c1e93e6d277110/LICENSE",
+    "git_blob_sha": "7d19426e7a09d04cef6dbd2a2857434036362ee1"
+  },
+  {
+    "file": "licenses/upstream/numba--numba--LICENSES.third-party",
+    "url": "https://github.com/numba/numba/blob/5781334aa654972fdc749003e7c1e93e6d277110/LICENSES.third-party",
+    "git_blob_sha": "6684e9e8dc0d945c34ceea929e0433d140b994af"
+  },
+  {
+    "file": "licenses/upstream/cockroachdb--pebble--LICENSE",
+    "url": "https://github.com/cockroachdb/pebble/blob/1454d2bc0f378d7f34766afafee68a77e7b85995/LICENSE",
+    "git_blob_sha": "fec05ce12959071b7415961a3358572518244555"
+  }
+]

@@ -1,0 +1,276 @@
+% Compile from 1012-Manuscript with:
+% pdflatex -output-directory=Figures Figures/agentcue_framework.tex
+% All positions and comparison bars are schematic, not experimental data.
+% The lower band enlarges "Compare locally": bars are log fitted means split into
+% activity and affinity terms; the map reads affinity along the line of sight of worker i.
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,bm}
+\usetikzlibrary{arrows.meta,calc,shapes.geometric,patterns}
+\definecolor{ink}{HTML}{25364A}
+\definecolor{worker}{HTML}{306C9E}
+\definecolor{task}{HTML}{C28531}
+\definecolor{teal}{HTML}{277C7A}
+\definecolor{muted}{HTML}{667483}
+\definecolor{edge}{HTML}{94A9BB}
+\definecolor{pale}{HTML}{F0F5F8}
+\definecolor{warm}{HTML}{FBF6ED}
+\definecolor{rule}{HTML}{D0DBE3}
+\definecolor{own}{HTML}{C9D0D7}
+\begin{document}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  font=\sffamily\fontsize{9}{11}\selectfont,text=ink,
+  line cap=round,line join=round,
+  flow/.style={-{Stealth[length=2.4mm,width=1.8mm]},draw=ink!75,line width=1.05pt},
+  thinflow/.style={-{Stealth[length=1.8mm,width=1.3mm]},draw=muted,line width=.7pt},
+  wn/.style={circle,draw=white,line width=.5pt,fill=worker,minimum size=4.3mm,inner sep=0pt},
+  hn/.style={circle,draw=worker,line width=.8pt,fill=white,minimum size=4.3mm,inner sep=0pt},
+  tn/.style={rectangle,draw=white,line width=.5pt,fill=task,minimum size=4.4mm,inner sep=0pt},
+  heading/.style={font=\sffamily\bfseries\fontsize{10}{12}\selectfont},
+  small/.style={font=\sffamily\fontsize{8}{9.5}\selectfont},
+  sym/.style={font=\fontsize{8.5}{10}\selectfont},
+  netedge/.style={draw=edge,line width=.9pt},
+  paper/.style={draw=rule,fill=white,line width=.65pt,rounded corners=1.5pt},
+  proj/.style={draw=muted!80,line width=.45pt,dash pattern=on 1.4pt off 1.2pt},
+  zoom/.style={draw=teal!70,line width=.6pt,dash pattern=on 3pt off 2pt}
+]
+\path[use as bounding box] (0,-5.12) rectangle (16.2,8.55);
+
+% The two bands distinguish background estimation from each worker's choices.
+\fill[rounded corners=6pt,pale] (.35,4.72) rectangle (15.82,8.52);
+\fill[rounded corners=6pt,warm] (.35,.80) rectangle (15.82,4.24);
+\node[heading,anchor=west,text=teal] at (.65,8.20) {AgentCue};
+\node[small,anchor=east,text=muted] at (15.48,8.20) {Once per checkpoint};
+\node[heading,anchor=west] at (.65,3.93) {Worker $i$};
+\node[small,anchor=east,text=muted] at (15.48,3.93) {Local choices};
+
+% Top left: collaboration and participation share the same worker population.
+\node[heading] at (3.10,7.64) {Cumulative networks};
+\begin{scope}[shift={(1.22,5.72)}]
+  \coordinate (a1) at (.15,.65);
+  \coordinate (a2) at (.83,1.13);
+  \coordinate (a3) at (1.60,.79);
+  \coordinate (a4) at (1.36,.05);
+  \coordinate (a5) at (.49,-.03);
+  \foreach \u/\v in {1/2,2/3,3/4,4/5,5/1,2/5,2/4}
+    \draw[netedge] (a\u)--(a\v);
+  \foreach \j in {1,...,5} \node[wn] at (a\j) {};
+\end{scope}
+\begin{scope}[shift={(3.72,5.70)}]
+  \foreach \j/\yy in {1/0,2/.34,3/.68,4/1.02,5/1.36}
+    \coordinate (b\j) at (0,\yy);
+  \foreach \j/\yy in {1/.15,2/.68,3/1.21}
+    \coordinate (c\j) at (1.15,\yy);
+  \foreach \u/\v in {1/1,2/1,2/2,3/2,4/2,4/3,5/3}
+    \draw[netedge] (b\u)--(c\v);
+  \foreach \j in {1,...,5} \node[wn,minimum size=3.5mm] at (b\j) {};
+  \foreach \j in {1,...,3} \node[tn,minimum size=3.9mm] at (c\j) {};
+\end{scope}
+\node[small,align=center] at (2.04,5.04) {Collaboration\\[1pt]$\bm A^{(t)}$};
+\node[small,align=center] at (4.30,5.04) {Participation\\[1pt]$\bm B^{(t)}$};
+
+% Top middle: a shared latent space, plus the model's node effects.
+\node[heading] at (8.18,7.64) {Latent space model};
+\draw[paper] (6.67,5.60) rectangle (9.70,7.19);
+\draw[draw=rule,dashed,line width=.4pt] (8.18,5.72)--(8.18,7.05);
+\draw[draw=rule,dashed,line width=.4pt] (6.83,6.37)--(9.53,6.37);
+\foreach \xx/\yy in {7.03/6.80,7.64/6.62,8.80/6.87,8.54/5.99,9.24/6.17}
+  \node[wn,minimum size=3.4mm] at (\xx,\yy) {};
+\foreach \xx/\yy in {7.18/6.08,8.24/6.85,9.14/6.53}
+  \node[tn,minimum size=3.7mm] at (\xx,\yy) {};
+\node[small,align=center] at (8.18,5.12) {Shared worker positions\\[1pt]+ node effects};
+\draw[flow] (5.27,6.36)--(6.35,6.36);
+
+% Top right: a complete, versioned packet is published to the shared board.
+\node[heading] at (13.44,7.64) {Statistical summary};
+\draw[paper,fill=white!65!pale] (12.37,5.52) rectangle (14.60,7.06);
+\draw[paper] (12.23,5.66) rectangle (14.46,7.20);
+\fill[teal!10] (12.25,6.78) rectangle (14.44,7.18);
+\node[small,text=teal] at (13.35,6.98) {Version $t$};
+\node at (13.35,6.46) {$\widehat{\bm Z},\widehat{\bm W}$};
+\node at (13.35,5.99) {$\widehat{\bm\alpha},\widehat{\bm\beta},\widehat{\bm\gamma}$};
+\node[small,text=muted] at (13.44,5.15) {Shared board};
+\draw[flow] (10.00,6.36)--(11.88,6.36)
+  node[midway,above=4pt,small] {Publish};
+
+% A session reads a complete packet once. All comparisons then stay local.
+\draw[flow,draw=teal] (14.60,6.36)--(14.94,6.36)--(14.94,4.40)--(13.23,4.40)--(13.23,3.53);
+\node[small,fill=white,inner sep=2pt,text=teal] at (14.08,4.40) {Read once};
+
+% Bottom right: two local comparisons, drawn as schematic fitted-mean bars.
+\node[heading] at (13.35,3.27) {Compare locally};
+\node[small,anchor=west] at (11.69,2.75) {Task types};
+\node[small,anchor=west] at (13.78,2.75) {Collaborators};
+\foreach \yy/\ww in {2.29/.70,1.87/1.20,1.45/.91}{
+  \node[tn,minimum size=2.7mm] at (11.84,\yy) {};
+  \fill[task!55,rounded corners=.7pt] (12.13,\yy-.065) rectangle ++(\ww,.13);
+}
+\foreach \yy/\ww in {2.29/1.08,1.45/.78}{
+  \node[wn,minimum size=2.7mm] at (13.89,\yy) {};
+  \fill[worker!65,rounded corners=.7pt] (14.18,\yy-.065) rectangle ++(\ww,.13);
+}
+\node[hn,minimum size=2.5mm,line width=.6pt] at (13.89,1.87) {};
+\fill[worker!65,rounded corners=.7pt] (14.18,1.87-.065) rectangle ++(.45,.13);
+\node[small,text=muted] at (13.35,1.01) {Fitted means};
+
+% Bottom middle: inspect live conditions and the actual source evidence.
+\node[heading] at (8.19,3.27) {Check current needs};
+\draw[paper] (6.62,1.29) rectangle (7.77,2.62);
+\draw[muted,line width=.7pt] (6.82,2.35)--(7.56,2.35);
+\draw[muted,line width=.7pt] (6.82,2.10)--(7.43,2.10);
+\draw[teal!75,line width=1.2pt] (6.82,1.84)--(7.52,1.84);
+\draw[muted,line width=.7pt] (6.82,1.60)--(7.33,1.60);
+\node[small] at (7.19,1.01) {Evidence};
+\draw[paper] (8.38,1.29) rectangle (9.90,2.62);
+\node[tn,minimum size=3.4mm] at (8.72,2.22) {};
+\node[wn,minimum size=3.4mm] at (8.72,1.70) {};
+\draw[teal,line width=1pt] (9.04,2.23)--(9.19,2.08)--(9.51,2.43);
+\draw[teal,line width=1pt] (9.04,1.72)--(9.19,1.57)--(9.51,1.92);
+\node[small] at (9.14,1.01) {Availability};
+\draw[flow] (11.22,2.08)--(10.24,2.08);
+
+% Bottom left: the worker selects work and partners, then publishes results.
+\node[heading] at (3.02,3.27) {Choose and act};
+\node[wn,minimum size=6.0mm,label={[small]above:$i$}] (self) at (1.50,2.06) {};
+\node[wn,minimum size=4.2mm] (peerone) at (2.35,2.56) {};
+\node[wn,minimum size=4.2mm] (peertwo) at (2.35,1.56) {};
+\draw[netedge] (self)--(peerone);
+\draw[netedge] (self)--(peertwo);
+\node[tn,minimum size=5.2mm] (work) at (3.11,2.06) {};
+\draw[netedge] (peerone)--(work);
+\draw[netedge] (peertwo)--(work);
+\draw[thinflow] (3.49,2.06)--(4.01,2.06);
+\draw[paper] (4.18,1.47) rectangle (5.03,2.65);
+\foreach \yy/\len in {2.37/.48,2.12/.48,1.87/.32}
+  \draw[muted,line width=.65pt] (4.36,\yy)--++(\len,0);
+\node[small] at (2.22,1.01) {Claim / collaborate};
+\node[small] at (4.63,1.01) {Publish};
+\draw[flow] (6.21,2.08)--(5.37,2.08);
+
+% Feedback is generated by published work; it is not a scheduling command.
+\draw[flow,draw=teal] (4.63,.69)--(4.63,.32)--(.07,.32)--(.07,6.37)--(.97,6.37);
+\node[small,fill=white,inner sep=2.5pt,text=teal] at (2.57,.32) {New work records};
+
+% ---------------------------------------------------------------------------
+% Zoom: the local comparison, opened up. Bars are log fitted means, split into
+% the terms of the model; the common term of worker i cancels in a comparison.
+% ---------------------------------------------------------------------------
+\draw[zoom,rounded corners=3pt] (11.42,.86) rectangle (15.66,3.50);
+\shade[top color=teal!16,bottom color=teal!3] (11.42,.86)--(15.66,.86)--(15.82,-.30)--(.35,-.30)--cycle;
+\draw[zoom] (11.42,.86)--(.35,-.30);
+\draw[zoom] (15.66,.86)--(15.82,-.30);
+\fill[rounded corners=6pt,white] (.35,-4.55) rectangle (15.82,-.30);
+\draw[zoom,rounded corners=6pt] (.35,-4.55) rectangle (15.82,-.30);
+
+% Centre: one latent map, read along the line of sight of worker i. Each task
+% type and candidate sits at the height of its bar.
+\coordinate (O) at (8.10,-2.30);
+\draw[paper] (6.27,-4.08) rectangle (9.93,-.52);
+\draw[draw=rule,dashed,line width=.4pt] (6.40,-2.30)--(9.80,-2.30);
+\draw[draw=rule,dashed,line width=.4pt] (8.10,-3.96)--(8.10,-.64);
+\begin{scope}[shift={(O)}]
+  % background workers
+  \foreach \xx/\yy in {-1.35/.42,-.55/-1.45,.55/1.42,1.45/-1.38,-1.20/-.48}
+    \node[wn,minimum size=2.4mm,fill=worker!30] at (\xx,\yy) {};
+  \begin{scope}[rotate=30]
+    \draw[teal!12,line width=5pt] (-1.62,0)--(1.80,0);
+    \draw[teal!55,line width=1.1pt,dash pattern=on 2.5pt off 1.8pt] (-1.62,0)--(0,0);
+    \draw[teal,line width=1.25pt,-{Stealth[length=2.2mm,width=1.7mm]}] (0,0)--(1.92,0);
+  \end{scope}
+  % orthogonal projections onto the line of sight (feet at f*(cos30, sin30))
+  \foreach \xx/\yy in {-.92/.90,1.21/0,1.04/-.90}{
+    \pgfmathsetmacro{\f}{\xx*0.8660254+\yy*0.5}
+    \draw[proj] (\xx,\yy)--({\f*0.8660254},{\f*0.5});
+    \fill[task,rotate around={30:({\f*0.8660254},{\f*0.5})}] ({\f*0.8660254-.055},{\f*0.5-.055}) rectangle ({\f*0.8660254+.055},{\f*0.5+.055});
+  }
+  \foreach \xx/\yy in {.98/.90,-.12/-.90}{
+    \pgfmathsetmacro{\f}{\xx*0.8660254+\yy*0.5}
+    \draw[proj] (\xx,\yy)--({\f*0.8660254},{\f*0.5});
+    \fill[worker] ({\f*0.8660254},{\f*0.5}) circle (.06);
+  }
+  \node[tn,minimum size=3.3mm] at (-.92,.90) {};
+  \node[tn,minimum size=3.3mm] at (1.21,0) {};
+  \node[tn,minimum size=3.3mm] at (1.04,-.90) {};
+  \node[wn,minimum size=3.3mm] at (.98,.90) {};
+  \node[wn,minimum size=3.3mm] at (-.12,-.90) {};
+  \node[hn,minimum size=3.1mm,line width=.7pt] at (0,0) {};
+  \node[wn,minimum size=5.0mm,draw=white,line width=.8pt] (me) at ({.70*0.8660254},{.70*0.5}) {};
+\end{scope}
+\node[text=white,font=\bfseries\fontsize{7.5}{8}\selectfont] at (me) {$i$};
+
+% Left wing: task types. Bars grow away from the map.
+\def\xb{5.42}
+\foreach \yy/\gg/\aa in {-1.40/1.50/-.30,-2.30/1.55/.95,-3.20/1.35/.40}{
+  \fill[own] (\xb-.62,\yy-.13) rectangle (\xb,\yy+.13);
+  \fill[task!80] (\xb-.62-\gg,\yy-.13) rectangle (\xb-.62,\yy+.13);
+  \pgfmathsetmacro{\e}{\xb-.62-\gg}
+  \ifdim \aa pt>0pt
+    \fill[teal] (\e-\aa,\yy-.13) rectangle (\e,\yy+.13);
+  \else
+    \fill[white,opacity=.55] (\e,\yy-.13) rectangle (\e-\aa,\yy+.13);
+    \draw[pattern=north east lines,pattern color=teal,draw=teal,line width=.5pt] (\e,\yy-.13) rectangle (\e-\aa,\yy+.13);
+  \fi
+  \draw[ink,line width=.9pt] (\e-\aa,\yy-.20)--(\e-\aa,\yy+.20);
+  \node[tn,minimum size=3.3mm] at (\xb+.33,\yy) {};
+}
+\draw[draw=own!60!ink,line width=.8pt] (\xb-.70,-3.42)--(\xb+.08,-1.18);
+\draw[teal,line width=.8pt,dash pattern=on 2.5pt off 1.5pt,rounded corners=3pt] (2.08,-2.62) rectangle (5.92,-1.98);
+
+% Right wing: collaborators. The small square left of each candidate scales
+% with the fitted participation of the candidate in the needed task type.
+\def\xc{10.98}
+\foreach \yy/\aa/\pp/\sq in {-1.40/1.04/1.15/.30,-3.20/1.86/-.45/.20}{
+  \fill[own] (\xc,\yy-.13) rectangle (\xc+.62,\yy+.13);
+  \fill[worker!75] (\xc+.62,\yy-.13) rectangle (\xc+.62+\aa,\yy+.13);
+  \pgfmathsetmacro{\e}{\xc+.62+\aa}
+  \ifdim \pp pt>0pt
+    \fill[teal] (\e,\yy-.13) rectangle (\e+\pp,\yy+.13);
+  \else
+    \fill[white,opacity=.55] (\e+\pp,\yy-.13) rectangle (\e,\yy+.13);
+    \draw[pattern=north east lines,pattern color=teal,draw=teal,line width=.5pt] (\e+\pp,\yy-.13) rectangle (\e,\yy+.13);
+  \fi
+  \draw[ink,line width=.9pt] (\e+\pp,\yy-.20)--(\e+\pp,\yy+.20);
+  \draw[teal,line width=.9pt] (\xc-.30,\yy) circle (.26);
+  \node[wn,minimum size=3.3mm] at (\xc-.30,\yy) {};
+  \fill[task] (\xc-.75-\sq/2,\yy-\sq/2) rectangle (\xc-.75+\sq/2,\yy+\sq/2);
+}
+% a candidate without records: activity baseline only; look up the history
+\fill[own] (\xc,-2.43) rectangle (\xc+.62,-2.17);
+\fill[worker!75] (\xc+.62,-2.43) rectangle (\xc+1.17,-2.17);
+\draw[ink,line width=.9pt] (\xc+1.17,-2.50)--(\xc+1.17,-2.10);
+\node[hn,minimum size=3.1mm,line width=.7pt] at (\xc-.30,-2.30) {};
+\draw[task,line width=.6pt] (\xc-.75-.09,-2.39) rectangle (\xc-.75+.09,-2.21);
+\begin{scope}[shift={(\xc+1.62,-2.27)}]
+  \draw[ink,line width=.9pt] (0,0) circle (.15);
+  \draw[ink,line width=1.4pt] (.11,-.11)--(.27,-.27);
+\end{scope}
+\draw[draw=own!60!ink,line width=.8pt] (\xc-.08,-3.42)--(\xc+.70,-1.18);
+
+% Terms of the model, by colour (superscripts (t) omitted).
+\begin{scope}[shift={(1.30,-3.98)}]
+  \fill[own] (0,-.08) rectangle (.34,.08); \draw[own!60!ink,line width=.6pt] (-.02,-.12)--(.36,.12);
+  \node[sym,anchor=west] at (.40,0) {$\widehat\beta_i$};
+  \fill[task!80] (1.15,-.08) rectangle (1.49,.08);
+  \node[sym,anchor=west] at (1.55,0) {$\widehat\gamma_k$};
+  \fill[teal] (2.30,-.08) rectangle (2.64,.08);
+  \node[sym,anchor=west] at (2.70,0) {$\widehat{\bm z}_i^{\top}\widehat{\bm w}_k$};
+\end{scope}
+\begin{scope}[shift={(10.80,-3.98)}]
+  \fill[own] (0,-.08) rectangle (.34,.08); \draw[own!60!ink,line width=.6pt] (-.02,-.12)--(.36,.12);
+  \node[sym,anchor=west] at (.40,0) {$\widehat\alpha_i$};
+  \fill[worker!75] (1.15,-.08) rectangle (1.49,.08);
+  \node[sym,anchor=west] at (1.55,0) {$\widehat\alpha_\ell$};
+  \fill[teal] (2.30,-.08) rectangle (2.64,.08);
+  \node[sym,anchor=west] at (2.70,0) {$\widehat{\bm z}_i^{\top}\widehat{\bm z}_\ell$};
+\end{scope}
+
+% Shape and colour encode entity type consistently throughout the figure.
+\node[wn,minimum size=2.7mm] at (9.86,-4.86) {};
+\node[small,anchor=west] at (10.07,-4.86) {Worker};
+\node[hn,minimum size=2.5mm,line width=.6pt] at (11.60,-4.86) {};
+\node[small,anchor=west] at (11.81,-4.86) {No records};
+\node[tn,minimum size=2.8mm] at (13.89,-4.86) {};
+\node[small,anchor=west] at (14.10,-4.86) {Task type};
+\end{tikzpicture}
+\end{document}

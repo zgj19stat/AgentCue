@@ -1,0 +1,70 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "summary": {
+      "type": "string"
+    },
+    "published_attempts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "useful_work_remaining": {
+      "type": "boolean"
+    },
+    "continuation_assessment": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "stop_reason": {
+          "type": "string",
+          "enum": [
+            "action_budget",
+            "time_budget",
+            "available_work_blocked",
+            "no_supported_useful_work",
+            "unrecoverable_tool_failure",
+            "yield_to_team"
+          ]
+        },
+        "remaining_actions": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "unsubmitted_questions": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "next_opportunity_or_blocker": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "stop_reason",
+        "remaining_actions",
+        "unsubmitted_questions",
+        "next_opportunity_or_blocker",
+        "reason"
+      ]
+    },
+    "continuity_proof": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "summary",
+    "published_attempts",
+    "useful_work_remaining",
+    "continuation_assessment",
+    "continuity_proof"
+  ]
+}

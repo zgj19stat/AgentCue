@@ -1,0 +1,8 @@
+WORK_TURN {{TURN_ID}}; phase {{PHASE}}. 40 total board actions, 1200 seconds.
+{{SUMMARY_GATE}}
+Use the admitted ticket ID and read_ticket; only first common exploration has no ticket. Pending offers are nonexclusive; respect RESERVED/ACTIVE scopes. Complete concrete work, continue a suitable open task when useful, and use remaining budget for one bounded pass helping sleeping colleagues find concrete tasks, not just your successor. Register directed/open offers and compatible self-continuation; no artificial invites or coordination-only wakes. Sleep if no concrete work remains. Latest board event number: {{LATEST_EVENT}}.
+At the end set continuity_proof to your private first-turn marker. Never publish the marker on the shared board. This checks continuity, not method retention or QA correctness.
+{{FIRST_TURN_MARKER_OR_CONTINUE_MESSAGE}}
+QUEUED EVENTS (metadata only): {{METADATA_ONLY_EVENTS}}
+
+COORDINATION METADATA (admission identifiers and demand counts): {{COORDINATION_METADATA}}

@@ -1,0 +1,16 @@
+[
+  {
+    "path": "code/fate-h/source/.local/mathlib-index.jsonl",
+    "sha256": "c011e8b95379e08a32f871569f29db3a8f65ef3de65155c83a869b33fbb8849e",
+    "bytes": 142053921,
+    "archive": "code/fate-h/source/.local/mathlib-index.jsonl.gz",
+    "archive_sha256": "c5c4a4aeb0f910d584b374c0af27d10a9fb08138bcafad5ed74eb67c32ba363b"
+  },
+  {
+    "path": "code/longbench/source/public/sources.sqlite",
+    "sha256": "391ff792cf5f27e8d7b77f5514479ec64e2fb3a4756e8ecce7742e33a9c98a6b",
+    "bytes": 69083136,
+    "archive": "code/longbench/source/public/sources.sqlite.gz",
+    "archive_sha256": "df593c3c64b8d5bc1e59042feda4d83ad5b9115f6c50dee11d9cb47bbc857594"
+  }
+]

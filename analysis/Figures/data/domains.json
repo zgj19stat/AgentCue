@@ -1,0 +1,527 @@
+[
+  {
+    "run": 1,
+    "arm": "base",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 30
+  },
+  {
+    "run": 1,
+    "arm": "base",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 8
+  },
+  {
+    "run": 1,
+    "arm": "base",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 8
+  },
+  {
+    "run": 1,
+    "arm": "base",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 10
+  },
+  {
+    "run": 1,
+    "arm": "base",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 15
+  },
+  {
+    "run": 1,
+    "arm": "pro",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 32
+  },
+  {
+    "run": 1,
+    "arm": "pro",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 9
+  },
+  {
+    "run": 1,
+    "arm": "pro",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 8
+  },
+  {
+    "run": 1,
+    "arm": "pro",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 1,
+    "arm": "pro",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 16
+  },
+  {
+    "run": 1,
+    "arm": "history",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 30
+  },
+  {
+    "run": 1,
+    "arm": "history",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 10
+  },
+  {
+    "run": 1,
+    "arm": "history",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 8
+  },
+  {
+    "run": 1,
+    "arm": "history",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 1,
+    "arm": "history",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  },
+  {
+    "run": 2,
+    "arm": "base",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 29
+  },
+  {
+    "run": 2,
+    "arm": "base",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 9
+  },
+  {
+    "run": 2,
+    "arm": "base",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 8
+  },
+  {
+    "run": 2,
+    "arm": "base",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 8
+  },
+  {
+    "run": 2,
+    "arm": "base",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 15
+  },
+  {
+    "run": 2,
+    "arm": "pro",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 32
+  },
+  {
+    "run": 2,
+    "arm": "pro",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 9
+  },
+  {
+    "run": 2,
+    "arm": "pro",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 9
+  },
+  {
+    "run": 2,
+    "arm": "pro",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 2,
+    "arm": "pro",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 17
+  },
+  {
+    "run": 2,
+    "arm": "history",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 30
+  },
+  {
+    "run": 2,
+    "arm": "history",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 8
+  },
+  {
+    "run": 2,
+    "arm": "history",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 10
+  },
+  {
+    "run": 2,
+    "arm": "history",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 2,
+    "arm": "history",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  },
+  {
+    "run": 3,
+    "arm": "base",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 31
+  },
+  {
+    "run": 3,
+    "arm": "base",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 10
+  },
+  {
+    "run": 3,
+    "arm": "base",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 9
+  },
+  {
+    "run": 3,
+    "arm": "base",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 10
+  },
+  {
+    "run": 3,
+    "arm": "base",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  },
+  {
+    "run": 3,
+    "arm": "pro",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 31
+  },
+  {
+    "run": 3,
+    "arm": "pro",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 10
+  },
+  {
+    "run": 3,
+    "arm": "pro",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 10
+  },
+  {
+    "run": 3,
+    "arm": "pro",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 3,
+    "arm": "pro",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  },
+  {
+    "run": 3,
+    "arm": "history",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 32
+  },
+  {
+    "run": 3,
+    "arm": "history",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 9
+  },
+  {
+    "run": 3,
+    "arm": "history",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 9
+  },
+  {
+    "run": 3,
+    "arm": "history",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 3,
+    "arm": "history",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 13
+  },
+  {
+    "run": 4,
+    "arm": "base",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 31
+  },
+  {
+    "run": 4,
+    "arm": "base",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 8
+  },
+  {
+    "run": 4,
+    "arm": "base",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 10
+  },
+  {
+    "run": 4,
+    "arm": "base",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 10
+  },
+  {
+    "run": 4,
+    "arm": "base",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 12
+  },
+  {
+    "run": 4,
+    "arm": "pro",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 31
+  },
+  {
+    "run": 4,
+    "arm": "pro",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 8
+  },
+  {
+    "run": 4,
+    "arm": "pro",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 10
+  },
+  {
+    "run": 4,
+    "arm": "pro",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 10
+  },
+  {
+    "run": 4,
+    "arm": "pro",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 15
+  },
+  {
+    "run": 4,
+    "arm": "history",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 33
+  },
+  {
+    "run": 4,
+    "arm": "history",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 7
+  },
+  {
+    "run": 4,
+    "arm": "history",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 8
+  },
+  {
+    "run": 4,
+    "arm": "history",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 4,
+    "arm": "history",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 15
+  },
+  {
+    "run": 5,
+    "arm": "base",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 30
+  },
+  {
+    "run": 5,
+    "arm": "base",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 10
+  },
+  {
+    "run": 5,
+    "arm": "base",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 10
+  },
+  {
+    "run": 5,
+    "arm": "base",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 8
+  },
+  {
+    "run": 5,
+    "arm": "base",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 16
+  },
+  {
+    "run": 5,
+    "arm": "pro",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 33
+  },
+  {
+    "run": 5,
+    "arm": "pro",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 9
+  },
+  {
+    "run": 5,
+    "arm": "pro",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 9
+  },
+  {
+    "run": 5,
+    "arm": "pro",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 5,
+    "arm": "pro",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  },
+  {
+    "run": 5,
+    "arm": "history",
+    "domain": "Academic",
+    "n": 50,
+    "correct": 31
+  },
+  {
+    "run": 5,
+    "arm": "history",
+    "domain": "Financial",
+    "n": 15,
+    "correct": 8
+  },
+  {
+    "run": 5,
+    "arm": "history",
+    "domain": "Governmental",
+    "n": 23,
+    "correct": 9
+  },
+  {
+    "run": 5,
+    "arm": "history",
+    "domain": "Legal",
+    "n": 14,
+    "correct": 9
+  },
+  {
+    "run": 5,
+    "arm": "history",
+    "domain": "Multi-news",
+    "n": 23,
+    "correct": 14
+  }
+]

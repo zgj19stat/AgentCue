@@ -1,0 +1,140 @@
+{
+  "task_type_counts_may_overlap": true,
+  "rows": [
+    {
+      "replicate": "R1",
+      "guideline": "base",
+      "works": 393,
+      "extract": 97,
+      "compare": 99,
+      "inference": 73,
+      "review": 125
+    },
+    {
+      "replicate": "R1",
+      "guideline": "pro",
+      "works": 376,
+      "extract": 89,
+      "compare": 108,
+      "inference": 74,
+      "review": 105
+    },
+    {
+      "replicate": "R1",
+      "guideline": "history",
+      "works": 415,
+      "extract": 104,
+      "compare": 96,
+      "inference": 70,
+      "review": 145
+    },
+    {
+      "replicate": "R2",
+      "guideline": "base",
+      "works": 386,
+      "extract": 75,
+      "compare": 114,
+      "inference": 66,
+      "review": 134
+    },
+    {
+      "replicate": "R2",
+      "guideline": "pro",
+      "works": 359,
+      "extract": 79,
+      "compare": 111,
+      "inference": 69,
+      "review": 104
+    },
+    {
+      "replicate": "R2",
+      "guideline": "history",
+      "works": 395,
+      "extract": 80,
+      "compare": 119,
+      "inference": 64,
+      "review": 136
+    },
+    {
+      "replicate": "R3",
+      "guideline": "base",
+      "works": 379,
+      "extract": 93,
+      "compare": 103,
+      "inference": 67,
+      "review": 118
+    },
+    {
+      "replicate": "R3",
+      "guideline": "pro",
+      "works": 358,
+      "extract": 73,
+      "compare": 103,
+      "inference": 72,
+      "review": 112
+    },
+    {
+      "replicate": "R3",
+      "guideline": "history",
+      "works": 375,
+      "extract": 77,
+      "compare": 106,
+      "inference": 69,
+      "review": 127
+    },
+    {
+      "replicate": "R4",
+      "guideline": "base",
+      "works": 373,
+      "extract": 84,
+      "compare": 108,
+      "inference": 66,
+      "review": 118
+    },
+    {
+      "replicate": "R4",
+      "guideline": "pro",
+      "works": 351,
+      "extract": 67,
+      "compare": 110,
+      "inference": 64,
+      "review": 112
+    },
+    {
+      "replicate": "R4",
+      "guideline": "history",
+      "works": 379,
+      "extract": 80,
+      "compare": 108,
+      "inference": 67,
+      "review": 124
+    },
+    {
+      "replicate": "R5",
+      "guideline": "base",
+      "works": 387,
+      "extract": 70,
+      "compare": 113,
+      "inference": 69,
+      "review": 135
+    },
+    {
+      "replicate": "R5",
+      "guideline": "pro",
+      "works": 381,
+      "extract": 57,
+      "compare": 108,
+      "inference": 80,
+      "review": 136
+    },
+    {
+      "replicate": "R5",
+      "guideline": "history",
+      "works": 401,
+      "extract": 77,
+      "compare": 115,
+      "inference": 73,
+      "review": 138
+    }
+  ]
+}

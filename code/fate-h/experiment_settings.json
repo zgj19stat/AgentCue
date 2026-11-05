@@ -1,0 +1,145 @@
+{
+  "shared": {
+    "workers": 32,
+    "common_turn_cap": 64,
+    "branch_new_turn_cap": 192,
+    "planned_effective_sessions": 256,
+    "activation_interval_seconds": 10,
+    "checkpoint_interval": 32,
+    "first_summary_checkpoint": 64,
+    "report_checkpoints": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "dimension": 2,
+    "pgd_iterations": 20000,
+    "gradient_tolerance": 1e-05,
+    "ridge_strength": 0.01,
+    "first_seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "objective_denominator": 624,
+    "task_types": [
+      "retrieve",
+      "derive",
+      "integrate",
+      "verify"
+    ],
+    "provider_model": "gpt-5.6-sol",
+    "model_reasoning_effort": "high",
+    "max_tool_actions": 100,
+    "max_lean_checks_per_session": 10,
+    "lean_timeout_seconds": 900,
+    "lean_concurrency": 8,
+    "lean_version": "4.28.0",
+    "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+    "mathlib_search_top_k": 10,
+    "cli_timeout_seconds": 43200,
+    "require_first_candidate_peer_input": false,
+    "require_peer_pass_before_submission": false,
+    "context_news_limit": 32,
+    "context_work_limit": 16,
+    "lean_thread_failure_retry": true,
+    "lean_thread_failure_retry_limit": 1,
+    "lean_thread_failure_retry_threads": 1,
+    "lean_execution_budget_includes_retry": true
+  },
+  "by_replicate_and_condition": {
+    "R1": {
+      "common": {
+        "activation_order_seed": 853018190,
+        "question_order_seed": 1717881762
+      },
+      "base": {
+        "activation_order_seed": 853018190,
+        "question_order_seed": 1717881762
+      },
+      "pro": {
+        "activation_order_seed": 853018190,
+        "question_order_seed": 1717881762
+      },
+      "history": {
+        "activation_order_seed": 853018190,
+        "question_order_seed": 1717881762
+      }
+    },
+    "R2": {
+      "common": {
+        "activation_order_seed": 1819185315,
+        "question_order_seed": 289630989
+      },
+      "base": {
+        "activation_order_seed": 1819185315,
+        "question_order_seed": 289630989
+      },
+      "pro": {
+        "activation_order_seed": 1819185315,
+        "question_order_seed": 289630989
+      },
+      "history": {
+        "activation_order_seed": 1819185315,
+        "question_order_seed": 289630989
+      }
+    },
+    "R3": {
+      "common": {
+        "activation_order_seed": 420360082,
+        "question_order_seed": 296081345
+      },
+      "base": {
+        "activation_order_seed": 420360082,
+        "question_order_seed": 296081345
+      },
+      "pro": {
+        "activation_order_seed": 420360082,
+        "question_order_seed": 296081345
+      },
+      "history": {
+        "activation_order_seed": 420360082,
+        "question_order_seed": 296081345
+      }
+    },
+    "R4": {
+      "common": {
+        "activation_order_seed": 588531881,
+        "question_order_seed": 1037087271
+      },
+      "base": {
+        "activation_order_seed": 588531881,
+        "question_order_seed": 1037087271
+      },
+      "pro": {
+        "activation_order_seed": 588531881,
+        "question_order_seed": 1037087271
+      },
+      "history": {
+        "activation_order_seed": 588531881,
+        "question_order_seed": 1037087271
+      }
+    },
+    "R5": {
+      "common": {
+        "activation_order_seed": 1719394676,
+        "question_order_seed": 1467292848
+      },
+      "base": {
+        "activation_order_seed": 1719394676,
+        "question_order_seed": 1467292848
+      },
+      "pro": {
+        "activation_order_seed": 1719394676,
+        "question_order_seed": 1467292848
+      },
+      "history": {
+        "activation_order_seed": 1719394676,
+        "question_order_seed": 1467292848
+      }
+    }
+  }
+}

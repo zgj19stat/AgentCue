@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+agentcue-output/
+code/*/source/validation/
+code/fate-h/source/.local/mathlib-index.jsonl
+code/longbench/source/public/sources.sqlite

@@ -1,0 +1,62 @@
+{
+  "checkpoint": 96,
+  "chooser": 25,
+  "values": [
+    {
+      "kind": "B",
+      "worker": 29,
+      "function": "MultiDoc/review",
+      "inner_product": -0.046714168675444825,
+      "affinity_term": -0.046714168675444825,
+      "activity_terms": {
+        "beta_i": 0.07374134744695902,
+        "gamma_k": -0.45290993274748187
+      },
+      "activity_term": -0.37916858530052283,
+      "log_fitted_mean": -0.42588275397596764,
+      "fitted_mean_count": 0.6531929219042697
+    },
+    {
+      "kind": "B",
+      "worker": 30,
+      "function": "MultiDoc/review",
+      "inner_product": 0.3271973425681793,
+      "affinity_term": 0.3271973425681793,
+      "activity_terms": {
+        "beta_i": 0.5205907812575127,
+        "gamma_k": -0.45290993274748187
+      },
+      "activity_term": 0.06768084851003081,
+      "log_fitted_mean": 0.3948781910782101,
+      "fitted_mean_count": 1.48420339069486
+    },
+    {
+      "kind": "A",
+      "worker": 25,
+      "peer": 29,
+      "inner_product": 0.7323671111020794,
+      "affinity_term": 0.7323671111020794,
+      "activity_terms": {
+        "alpha_i": -0.8471291561502458,
+        "alpha_j": -0.4212614574258119
+      },
+      "activity_term": -1.2683906135760576,
+      "log_fitted_mean": -0.5360235024739782,
+      "fitted_mean_count": 0.5850701628338417
+    },
+    {
+      "kind": "A",
+      "worker": 25,
+      "peer": 30,
+      "inner_product": 0.9614516419423913,
+      "affinity_term": 0.9614516419423913,
+      "activity_terms": {
+        "alpha_i": -0.8471291561502458,
+        "alpha_j": -0.03913588080913376
+      },
+      "activity_term": -0.8862650369593795,
+      "log_fitted_mean": 0.07518660498301177,
+      "fitted_mean_count": 1.0780853082061916
+    }
+  ]
+}

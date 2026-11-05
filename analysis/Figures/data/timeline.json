@@ -1,0 +1,2439 @@
+[
+  {
+    "call": "S00001",
+    "worker": 23,
+    "opened": 1792336729.6792693,
+    "closed": 1792336819.5821233,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00002",
+    "worker": 22,
+    "opened": 1792336740.126718,
+    "closed": 1792336806.5571644,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00003",
+    "worker": 12,
+    "opened": 1792336750.6221657,
+    "closed": 1792336821.9573886,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00004",
+    "worker": 6,
+    "opened": 1792336761.1116588,
+    "closed": 1792336836.042772,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00005",
+    "worker": 26,
+    "opened": 1792336771.5400097,
+    "closed": 1792336850.975377,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00006",
+    "worker": 10,
+    "opened": 1792336782.0143573,
+    "closed": 1792336868.758357,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00007",
+    "worker": 30,
+    "opened": 1792336792.4870226,
+    "closed": 1792336900.9918635,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00008",
+    "worker": 5,
+    "opened": 1792336802.9629893,
+    "closed": 1792336895.224189,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00009",
+    "worker": 22,
+    "opened": 1792336806.984195,
+    "closed": 1792336886.8795118,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00010",
+    "worker": 18,
+    "opened": 1792336813.583451,
+    "closed": 1792336934.50803,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00011",
+    "worker": 23,
+    "opened": 1792336819.844445,
+    "closed": 1792336913.644759,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00012",
+    "worker": 12,
+    "opened": 1792336822.2600932,
+    "closed": 1792336924.1575372,
+    "types": [
+      "compare",
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00013",
+    "worker": 3,
+    "opened": 1792336823.9836102,
+    "closed": 1792336907.406806,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00014",
+    "worker": 9,
+    "opened": 1792336834.6127589,
+    "closed": 1792336918.9920316,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00015",
+    "worker": 6,
+    "opened": 1792336836.4097397,
+    "closed": 1792336956.914834,
+    "types": [
+      "extract",
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00016",
+    "worker": 4,
+    "opened": 1792336845.2630618,
+    "closed": 1792336944.2688537,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00017",
+    "worker": 26,
+    "opened": 1792336851.4042406,
+    "closed": 1792336940.5234385,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00018",
+    "worker": 25,
+    "opened": 1792336855.7635143,
+    "closed": 1792336934.618377,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00019",
+    "worker": 21,
+    "opened": 1792336866.548928,
+    "closed": 1792336933.8298771,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00020",
+    "worker": 10,
+    "opened": 1792336869.1680717,
+    "closed": 1792336973.4112532,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00021",
+    "worker": 11,
+    "opened": 1792336877.2957425,
+    "closed": 1792336982.084003,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00022",
+    "worker": 22,
+    "opened": 1792336887.26848,
+    "closed": 1792336970.490503,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00023",
+    "worker": 29,
+    "opened": 1792336888.0644379,
+    "closed": 1792336986.43755,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00024",
+    "worker": 5,
+    "opened": 1792336895.7802205,
+    "closed": 1792337009.719556,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00025",
+    "worker": 8,
+    "opened": 1792336898.9504905,
+    "closed": 1792337009.1713872,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00026",
+    "worker": 30,
+    "opened": 1792336902.1915398,
+    "closed": 1792336983.6954029,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00027",
+    "worker": 3,
+    "opened": 1792336907.8788636,
+    "closed": 1792337023.5106688,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00028",
+    "worker": 24,
+    "opened": 1792336909.939016,
+    "closed": 1792337020.6014872,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00029",
+    "worker": 23,
+    "opened": 1792336914.0325496,
+    "closed": 1792337058.7694879,
+    "types": [
+      "compare",
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00030",
+    "worker": 9,
+    "opened": 1792336919.710569,
+    "closed": 1792337022.922097,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00031",
+    "worker": 19,
+    "opened": 1792336920.6557312,
+    "closed": 1792337051.0032737,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00032",
+    "worker": 12,
+    "opened": 1792336924.7439947,
+    "closed": 1792337051.0489285,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00033",
+    "worker": 13,
+    "opened": 1792336931.4892755,
+    "closed": 1792337064.9178405,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00034",
+    "worker": 21,
+    "opened": 1792336934.5375135,
+    "closed": 1792337027.48148,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00035",
+    "worker": 18,
+    "opened": 1792336935.0382965,
+    "closed": 1792337103.0644116,
+    "types": [
+      "compare",
+      "extract",
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00036",
+    "worker": 25,
+    "opened": 1792336935.6846702,
+    "closed": 1792337057.916967,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00037",
+    "worker": 26,
+    "opened": 1792336941.6891181,
+    "closed": 1792337050.218446,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00038",
+    "worker": 32,
+    "opened": 1792336942.2946959,
+    "closed": 1792337064.2160645,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00039",
+    "worker": 4,
+    "opened": 1792336945.332283,
+    "closed": 1792337081.677299,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00040",
+    "worker": 17,
+    "opened": 1792336953.4319003,
+    "closed": 1792337080.0006409,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00041",
+    "worker": 6,
+    "opened": 1792336958.0194938,
+    "closed": 1792337082.1595209,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00042",
+    "worker": 31,
+    "opened": 1792336964.2576811,
+    "closed": 1792337071.2867312,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00043",
+    "worker": 22,
+    "opened": 1792336971.108264,
+    "closed": 1792337076.639999,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00044",
+    "worker": 20,
+    "opened": 1792336975.1257966,
+    "closed": 1792337081.3504841,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00045",
+    "worker": 10,
+    "opened": 1792336975.551798,
+    "closed": 1792337092.980847,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00046",
+    "worker": 11,
+    "opened": 1792336983.100866,
+    "closed": 1792337112.0206397,
+    "types": [
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00047",
+    "worker": 30,
+    "opened": 1792336984.9410434,
+    "closed": 1792337114.5562294,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00048",
+    "worker": 28,
+    "opened": 1792336986.461455,
+    "closed": 1792337094.0531874,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00049",
+    "worker": 29,
+    "opened": 1792336987.2044683,
+    "closed": 1792337121.9756587,
+    "types": [
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00050",
+    "worker": 2,
+    "opened": 1792336997.9547594,
+    "closed": 1792337104.4957824,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00051",
+    "worker": 27,
+    "opened": 1792337009.7319448,
+    "closed": 1792337110.4568043,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00052",
+    "worker": 8,
+    "opened": 1792337011.5194657,
+    "closed": 1792337132.4774854,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00053",
+    "worker": 5,
+    "opened": 1792337012.272912,
+    "closed": 1792337141.8222704,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00054",
+    "worker": 1,
+    "opened": 1792337023.3631153,
+    "closed": 1792337133.8353887,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00055",
+    "worker": 24,
+    "opened": 1792337023.4158602,
+    "closed": 1792337143.0029442,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00056",
+    "worker": 3,
+    "opened": 1792337024.2137196,
+    "closed": 1792337158.7709858,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00057",
+    "worker": 9,
+    "opened": 1792337027.9620235,
+    "closed": 1792337162.472215,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00058",
+    "worker": 21,
+    "opened": 1792337029.6019714,
+    "closed": 1792337156.0916204,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00059",
+    "worker": 16,
+    "opened": 1792337035.4162886,
+    "closed": 1792337139.7687035,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00060",
+    "worker": 15,
+    "opened": 1792337047.1511717,
+    "closed": 1792337156.332573,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00061",
+    "worker": 26,
+    "opened": 1792337051.8092275,
+    "closed": 1792337138.420413,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00062",
+    "worker": 19,
+    "opened": 1792337052.4775414,
+    "closed": 1792337152.5341372,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00063",
+    "worker": 7,
+    "opened": 1792337060.0252278,
+    "closed": 1792337199.304124,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00064",
+    "worker": 14,
+    "opened": 1792337071.000208,
+    "closed": 1792337152.5562978,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00065",
+    "worker": 1,
+    "opened": 1792394880.1422749,
+    "closed": 1792395043.5340505,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00066",
+    "worker": 2,
+    "opened": 1792394881.5348897,
+    "closed": 1792395103.6831932,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00067",
+    "worker": 7,
+    "opened": 1792394882.8469815,
+    "closed": 1792395104.0647488,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00068",
+    "worker": 13,
+    "opened": 1792394884.2571414,
+    "closed": 1792395094.3487914,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00069",
+    "worker": 14,
+    "opened": 1792394885.4352834,
+    "closed": 1792395172.77381,
+    "types": [
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00070",
+    "worker": 15,
+    "opened": 1792394886.6713583,
+    "closed": 1792395096.9222734,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00071",
+    "worker": 16,
+    "opened": 1792394887.7713954,
+    "closed": 1792395043.8655057,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00072",
+    "worker": 17,
+    "opened": 1792394889.1055317,
+    "closed": 1792395040.95945,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00073",
+    "worker": 20,
+    "opened": 1792394890.3085043,
+    "closed": 1792395195.2017326,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00074",
+    "worker": 27,
+    "opened": 1792394891.736397,
+    "closed": 1792395160.9044967,
+    "types": [
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00075",
+    "worker": 28,
+    "opened": 1792394892.8427355,
+    "closed": 1792395169.1083574,
+    "types": [
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00076",
+    "worker": 31,
+    "opened": 1792394894.3807762,
+    "closed": 1792395054.966069,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00077",
+    "worker": 32,
+    "opened": 1792394895.4909332,
+    "closed": 1792395068.4435618,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00078",
+    "worker": 4,
+    "opened": 1792394896.7583416,
+    "closed": 1792395081.480158,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00079",
+    "worker": 8,
+    "opened": 1792394898.2227118,
+    "closed": 1792395025.6043737,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00080",
+    "worker": 11,
+    "opened": 1792394899.4743114,
+    "closed": 1792395094.1570725,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00081",
+    "worker": 18,
+    "opened": 1792394902.3335648,
+    "closed": 1792395094.3178852,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00082",
+    "worker": 19,
+    "opened": 1792394902.3025696,
+    "closed": 1792395120.5152135,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00083",
+    "worker": 24,
+    "opened": 1792394903.7211237,
+    "closed": 1792395060.789894,
+    "types": [
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00084",
+    "worker": 25,
+    "opened": 1792394906.2174616,
+    "closed": 1792395052.4207594,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00085",
+    "worker": 29,
+    "opened": 1792394907.6070414,
+    "closed": 1792395080.1241026,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00086",
+    "worker": 3,
+    "opened": 1792394907.7605705,
+    "closed": 1792395068.2306902,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00087",
+    "worker": 5,
+    "opened": 1792394909.1615682,
+    "closed": 1792395148.6458943,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00088",
+    "worker": 6,
+    "opened": 1792394910.5220568,
+    "closed": 1792395038.480236,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00089",
+    "worker": 9,
+    "opened": 1792394913.4223387,
+    "closed": 1792395081.1575882,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00090",
+    "worker": 10,
+    "opened": 1792394914.825855,
+    "closed": 1792395058.047373,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00091",
+    "worker": 12,
+    "opened": 1792394915.1572387,
+    "closed": 1792395094.0689802,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00092",
+    "worker": 21,
+    "opened": 1792394916.699878,
+    "closed": 1792395094.2813108,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00093",
+    "worker": 23,
+    "opened": 1792394919.8440745,
+    "closed": 1792395148.4338317,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00094",
+    "worker": 30,
+    "opened": 1792394921.5695105,
+    "closed": 1792395081.098824,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00095",
+    "worker": 22,
+    "opened": 1792394921.484584,
+    "closed": 1792395080.9743545,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00096",
+    "worker": 26,
+    "opened": 1792394921.8759608,
+    "closed": 1792395124.3727806,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00097",
+    "worker": 8,
+    "opened": 1792395027.6578941,
+    "closed": 1792395176.598822,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00098",
+    "worker": 6,
+    "opened": 1792395041.1152456,
+    "closed": 1792395229.01677,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00099",
+    "worker": 17,
+    "opened": 1792395043.7088206,
+    "closed": 1792395301.406218,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00100",
+    "worker": 1,
+    "opened": 1792395046.9618115,
+    "closed": 1792395237.69901,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00101",
+    "worker": 16,
+    "opened": 1792395047.0298216,
+    "closed": 1792395210.778162,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00102",
+    "worker": 25,
+    "opened": 1792395054.9958181,
+    "closed": 1792395243.3739727,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00103",
+    "worker": 31,
+    "opened": 1792395057.8456707,
+    "closed": 1792395229.2178936,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00104",
+    "worker": 10,
+    "opened": 1792395060.2559276,
+    "closed": 1792395285.9854033,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00105",
+    "worker": 24,
+    "opened": 1792395068.4706452,
+    "closed": 1792395237.6348681,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00106",
+    "worker": 32,
+    "opened": 1792395072.1157284,
+    "closed": 1792395271.8603208,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00107",
+    "worker": 3,
+    "opened": 1792395072.5859556,
+    "closed": 1792395323.2290606,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00108",
+    "worker": 29,
+    "opened": 1792395093.0920427,
+    "closed": 1792395237.3684957,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00109",
+    "worker": 4,
+    "opened": 1792395096.222881,
+    "closed": 1792395277.0580869,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00110",
+    "worker": 9,
+    "opened": 1792395096.9561613,
+    "closed": 1792395308.7625823,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00111",
+    "worker": 30,
+    "opened": 1792395097.139513,
+    "closed": 1792395243.043139,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00112",
+    "worker": 13,
+    "opened": 1792395103.7196047,
+    "closed": 1792395328.825897,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00113",
+    "worker": 15,
+    "opened": 1792395106.3291316,
+    "closed": 1792395346.4952939,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00114",
+    "worker": 11,
+    "opened": 1792395111.290692,
+    "closed": 1792395289.653797,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00115",
+    "worker": 18,
+    "opened": 1792395120.8079624,
+    "closed": 1792395368.274163,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00116",
+    "worker": 2,
+    "opened": 1792395124.793311,
+    "closed": 1792395402.7849462,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00117",
+    "worker": 7,
+    "opened": 1792395128.0278313,
+    "closed": 1792395294.2271774,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00118",
+    "worker": 19,
+    "opened": 1792395130.8932006,
+    "closed": 1792395345.9495988,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00119",
+    "worker": 12,
+    "opened": 1792395133.0551617,
+    "closed": 1792395317.583856,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00120",
+    "worker": 21,
+    "opened": 1792395139.1181803,
+    "closed": 1792395339.110975,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00121",
+    "worker": 22,
+    "opened": 1792395140.0984988,
+    "closed": 1792395322.380003,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00122",
+    "worker": 26,
+    "opened": 1792395140.8629036,
+    "closed": 1792395368.8601787,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00123",
+    "worker": 5,
+    "opened": 1792395160.9857292,
+    "closed": 1792395398.3813667,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00124",
+    "worker": 23,
+    "opened": 1792395161.3758075,
+    "closed": 1792395398.1723704,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00125",
+    "worker": 27,
+    "opened": 1792395164.9592001,
+    "closed": 1792395357.2273054,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00126",
+    "worker": 28,
+    "opened": 1792395173.169003,
+    "closed": 1792395379.8728037,
+    "types": [
+      "compare",
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00127",
+    "worker": 14,
+    "opened": 1792395177.0189006,
+    "closed": 1792395462.2442122,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00128",
+    "worker": 8,
+    "opened": 1792395181.6334338,
+    "closed": 1792395357.0818472,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00129",
+    "worker": 20,
+    "opened": 1792395198.7457767,
+    "closed": 1792395438.1521592,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00130",
+    "worker": 16,
+    "opened": 1792395217.908585,
+    "closed": 1792395392.989821,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00131",
+    "worker": 31,
+    "opened": 1792395238.072225,
+    "closed": 1792395416.5757878,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00132",
+    "worker": 6,
+    "opened": 1792395238.7015262,
+    "closed": 1792395425.7588568,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00133",
+    "worker": 24,
+    "opened": 1792395247.0523765,
+    "closed": 1792395426.6128325,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00134",
+    "worker": 1,
+    "opened": 1792395255.3128726,
+    "closed": 1792395438.675178,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00135",
+    "worker": 25,
+    "opened": 1792395266.875501,
+    "closed": 1792395432.856474,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00136",
+    "worker": 29,
+    "opened": 1792395267.705402,
+    "closed": 1792395431.0997238,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00137",
+    "worker": 30,
+    "opened": 1792395268.9997,
+    "closed": 1792395541.541946,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00138",
+    "worker": 32,
+    "opened": 1792395277.2352645,
+    "closed": 1792395433.7711155,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00139",
+    "worker": 4,
+    "opened": 1792395281.534685,
+    "closed": 1792395972.1188672,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00140",
+    "worker": 10,
+    "opened": 1792395289.6764889,
+    "closed": 1792395625.1214743,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00141",
+    "worker": 11,
+    "opened": 1792395294.4851964,
+    "closed": 1792395403.199758,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00142",
+    "worker": 7,
+    "opened": 1792395302.0121777,
+    "closed": 1792395552.515786,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00143",
+    "worker": 17,
+    "opened": 1792395307.6771772,
+    "closed": 1792395518.9727,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00144",
+    "worker": 9,
+    "opened": 1792395312.807686,
+    "closed": 1792395598.2839441,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00145",
+    "worker": 12,
+    "opened": 1792395329.232702,
+    "closed": 1792395480.9377785,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00146",
+    "worker": 22,
+    "opened": 1792395340.2932146,
+    "closed": 1792395532.8732488,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00147",
+    "worker": 13,
+    "opened": 1792395346.5184896,
+    "closed": 1792395620.2483497,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00148",
+    "worker": 3,
+    "opened": 1792395355.083967,
+    "closed": 1792395642.955259,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00149",
+    "worker": 21,
+    "opened": 1792395365.9229705,
+    "closed": 1792395607.5919437,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00150",
+    "worker": 15,
+    "opened": 1792395373.287116,
+    "closed": 1792395581.62354,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00151",
+    "worker": 27,
+    "opened": 1792395378.4192953,
+    "closed": 1792395639.487873,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00152",
+    "worker": 18,
+    "opened": 1792395387.6133437,
+    "closed": 1792395541.5866387,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00153",
+    "worker": 19,
+    "opened": 1792395393.201305,
+    "closed": 1792395575.1482127,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00154",
+    "worker": 28,
+    "opened": 1792395398.4095902,
+    "closed": 1792395639.282016,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00155",
+    "worker": 8,
+    "opened": 1792395398.841089,
+    "closed": 1792395625.5653586,
+    "types": [
+      "compare",
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00156",
+    "worker": 26,
+    "opened": 1792395403.550784,
+    "closed": 1792395742.195971,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00157",
+    "worker": 16,
+    "opened": 1792395412.8232985,
+    "closed": 1792395581.331234,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00158",
+    "worker": 5,
+    "opened": 1792395420.2736735,
+    "closed": 1792395863.4370475,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00159",
+    "worker": 2,
+    "opened": 1792395426.6641486,
+    "closed": 1792395566.013107,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00160",
+    "worker": 31,
+    "opened": 1792395432.902782,
+    "closed": 1792395626.0851216,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00161",
+    "worker": 11,
+    "opened": 1792395437.3200297,
+    "closed": 1792395597.4999986,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00162",
+    "worker": 23,
+    "opened": 1792395448.2418268,
+    "closed": 1792395608.993572,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00163",
+    "worker": 32,
+    "opened": 1792395453.2590406,
+    "closed": 1792395619.764924,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00164",
+    "worker": 20,
+    "opened": 1792395462.3054602,
+    "closed": 1792395668.5468023,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00165",
+    "worker": 1,
+    "opened": 1792395466.0957837,
+    "closed": 1792395607.1477323,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00166",
+    "worker": 24,
+    "opened": 1792395467.9383316,
+    "closed": 1792395705.6640575,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00167",
+    "worker": 25,
+    "opened": 1792395478.8649023,
+    "closed": 1792395625.616667,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00168",
+    "worker": 14,
+    "opened": 1792395504.6960204,
+    "closed": 1792395772.3375545,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00169",
+    "worker": 29,
+    "opened": 1792395516.5757732,
+    "closed": 1792395925.8924682,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00170",
+    "worker": 6,
+    "opened": 1792395519.0020375,
+    "closed": 1792395798.3243134,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00171",
+    "worker": 12,
+    "opened": 1792395519.0367022,
+    "closed": 1792395614.9000664,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00172",
+    "worker": 17,
+    "opened": 1792395532.9818552,
+    "closed": 1792395797.3998559,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00173",
+    "worker": 22,
+    "opened": 1792395537.3013387,
+    "closed": 1792395839.4385881,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00174",
+    "worker": 18,
+    "opened": 1792395552.7928944,
+    "closed": 1792395639.5347745,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00175",
+    "worker": 30,
+    "opened": 1792395553.1287954,
+    "closed": 1792395902.9649765,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00176",
+    "worker": 7,
+    "opened": 1792395566.71862,
+    "closed": 1792395998.6763694,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00177",
+    "worker": 2,
+    "opened": 1792395572.4685965,
+    "closed": 1792395904.2342906,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00178",
+    "worker": 19,
+    "opened": 1792395581.6620631,
+    "closed": 1792395921.4293995,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00179",
+    "worker": 15,
+    "opened": 1792395598.7521715,
+    "closed": 1792395822.3418434,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00180",
+    "worker": 16,
+    "opened": 1792395602.0900111,
+    "closed": 1792395893.5061543,
+    "types": [
+      "compare",
+      "review"
+    ]
+  },
+  {
+    "call": "S00181",
+    "worker": 9,
+    "opened": 1792395607.7612607,
+    "closed": 1792395999.6718845,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00182",
+    "worker": 11,
+    "opened": 1792395609.4709394,
+    "closed": 1792396109.3163066,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00183",
+    "worker": 1,
+    "opened": 1792395623.5845706,
+    "closed": 1792396016.6355202,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00184",
+    "worker": 21,
+    "opened": 1792395625.7216792,
+    "closed": 1792395920.068781,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00185",
+    "worker": 23,
+    "opened": 1792395626.2469397,
+    "closed": 1792396009.4716778,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00186",
+    "worker": 13,
+    "opened": 1792395642.711526,
+    "closed": 1792396059.1931741,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00187",
+    "worker": 31,
+    "opened": 1792395645.598726,
+    "closed": 1792395845.5557144,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00188",
+    "worker": 27,
+    "opened": 1792395646.0010457,
+    "closed": 1792395938.2008038,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00189",
+    "worker": 28,
+    "opened": 1792395668.6673238,
+    "closed": 1792396017.0900958,
+    "types": [
+      "compare",
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00190",
+    "worker": 32,
+    "opened": 1792395695.7734468,
+    "closed": 1792395862.7910578,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00191",
+    "worker": 3,
+    "opened": 1792395705.7797084,
+    "closed": 1792396092.1225393,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00192",
+    "worker": 8,
+    "opened": 1792395710.5220885,
+    "closed": 1792396019.848568,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00193",
+    "worker": 20,
+    "opened": 1792395715.626611,
+    "closed": 1792395943.2147198,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00194",
+    "worker": 10,
+    "opened": 1792395727.358104,
+    "closed": 1792396065.1926093,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00195",
+    "worker": 18,
+    "opened": 1792395734.0160604,
+    "closed": 1792396092.0413735,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00196",
+    "worker": 24,
+    "opened": 1792395740.7738514,
+    "closed": 1792395946.2936866,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00197",
+    "worker": 25,
+    "opened": 1792395742.9337037,
+    "closed": 1792395919.4066658,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00198",
+    "worker": 12,
+    "opened": 1792395769.3575964,
+    "closed": 1792395920.2589092,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00199",
+    "worker": 26,
+    "opened": 1792395777.7122908,
+    "closed": 1792396229.7295606,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00200",
+    "worker": 14,
+    "opened": 1792395780.6249943,
+    "closed": 1792396283.9219203,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00201",
+    "worker": 17,
+    "opened": 1792395822.3950958,
+    "closed": 1792396115.9818604,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00202",
+    "worker": 6,
+    "opened": 1792395826.271696,
+    "closed": 1792396013.6681411,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00203",
+    "worker": 15,
+    "opened": 1792395839.4759934,
+    "closed": 1792396040.0125847,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00204",
+    "worker": 22,
+    "opened": 1792395845.6569192,
+    "closed": 1792396150.7527874,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00205",
+    "worker": 31,
+    "opened": 1792395863.5825868,
+    "closed": 1792396014.3017564,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00206",
+    "worker": 5,
+    "opened": 1792395894.0468085,
+    "closed": 1792396171.8845775,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00207",
+    "worker": 32,
+    "opened": 1792395894.335067,
+    "closed": 1792396020.889173,
+    "types": [
+      "compare"
+    ]
+  },
+  {
+    "call": "S00208",
+    "worker": 16,
+    "opened": 1792395904.4835231,
+    "closed": 1792396073.3579912,
+    "types": [
+      "compare",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00209",
+    "worker": 2,
+    "opened": 1792395921.4777126,
+    "closed": 1792396243.2128818,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00210",
+    "worker": 30,
+    "opened": 1792395921.6113968,
+    "closed": 1792396115.589746,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00211",
+    "worker": 19,
+    "opened": 1792395923.2930756,
+    "closed": 1792396195.9540496,
+    "types": [
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00212",
+    "worker": 21,
+    "opened": 1792395928.2158542,
+    "closed": 1792396091.7982621,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00213",
+    "worker": 25,
+    "opened": 1792395932.2029495,
+    "closed": 1792396072.3412223,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00214",
+    "worker": 29,
+    "opened": 1792395937.151901,
+    "closed": 1792396308.946867,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00215",
+    "worker": 12,
+    "opened": 1792395937.8843946,
+    "closed": 1792396277.765737,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00216",
+    "worker": 27,
+    "opened": 1792395946.7445526,
+    "closed": 1792396307.7811077,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00217",
+    "worker": 20,
+    "opened": 1792395985.0418365,
+    "closed": 1792396171.396965,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00218",
+    "worker": 24,
+    "opened": 1792395999.725116,
+    "closed": 1792396208.3416018,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00219",
+    "worker": 4,
+    "opened": 1792395999.7630672,
+    "closed": 1792396104.8816442,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00220",
+    "worker": 7,
+    "opened": 1792396006.4702272,
+    "closed": 1792396262.3903997,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00221",
+    "worker": 9,
+    "opened": 1792396006.8089142,
+    "closed": 1792396181.594823,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00222",
+    "worker": 23,
+    "opened": 1792396014.7368867,
+    "closed": 1792396389.1986492,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00223",
+    "worker": 31,
+    "opened": 1792396021.5285008,
+    "closed": 1792396315.9084432,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00224",
+    "worker": 6,
+    "opened": 1792396024.9242508,
+    "closed": 1792396180.7878864,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00225",
+    "worker": 28,
+    "opened": 1792396040.2642348,
+    "closed": 1792396369.3488579,
+    "types": [
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00226",
+    "worker": 1,
+    "opened": 1792396043.2702644,
+    "closed": 1792396251.676211,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00227",
+    "worker": 8,
+    "opened": 1792396052.5260944,
+    "closed": 1792396241.8851178,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00228",
+    "worker": 32,
+    "opened": 1792396055.719788,
+    "closed": 1792396408.6617377,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00229",
+    "worker": 15,
+    "opened": 1792396057.2005746,
+    "closed": 1792396276.9314895,
+    "types": [
+      "extract",
+      "inference"
+    ]
+  },
+  {
+    "call": "S00230",
+    "worker": 13,
+    "opened": 1792396065.2906044,
+    "closed": 1792396208.1407778,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00231",
+    "worker": 10,
+    "opened": 1792396069.2148037,
+    "closed": 1792396242.4662654,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00232",
+    "worker": 25,
+    "opened": 1792396096.1021254,
+    "closed": 1792396311.767833,
+    "types": [
+      "inference",
+      "review"
+    ]
+  },
+  {
+    "call": "S00233",
+    "worker": 16,
+    "opened": 1792396100.1223652,
+    "closed": 1792396251.461147,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00234",
+    "worker": 3,
+    "opened": 1792396109.6618521,
+    "closed": 1792396311.559907,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00235",
+    "worker": 18,
+    "opened": 1792396110.118868,
+    "closed": 1792396277.4596477,
+    "types": [
+      "inference"
+    ]
+  },
+  {
+    "call": "S00236",
+    "worker": 21,
+    "opened": 1792396112.3927453,
+    "closed": 1792396361.513962,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00237",
+    "worker": 4,
+    "opened": 1792396114.7202537,
+    "closed": 1792396339.4571385,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00238",
+    "worker": 11,
+    "opened": 1792396116.1129227,
+    "closed": 1792396353.8401933,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00239",
+    "worker": 17,
+    "opened": 1792396130.3484802,
+    "closed": 1792396319.5892217,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00240",
+    "worker": 30,
+    "opened": 1792396131.1407342,
+    "closed": 1792396299.974271,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00241",
+    "worker": 22,
+    "opened": 1792396174.2430837,
+    "closed": 1792396360.5694118,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00242",
+    "worker": 20,
+    "opened": 1792396181.000969,
+    "closed": 1792396330.3891764,
+    "types": [
+      "compare",
+      "extract"
+    ]
+  },
+  {
+    "call": "S00243",
+    "worker": 5,
+    "opened": 1792396193.4181612,
+    "closed": 1792396374.2709365,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00244",
+    "worker": 6,
+    "opened": 1792396208.4635482,
+    "closed": 1792396301.4547737,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00245",
+    "worker": 9,
+    "opened": 1792396218.6207588,
+    "closed": 1792396464.6717148,
+    "types": [
+      "compare",
+      "extract",
+      "review"
+    ]
+  },
+  {
+    "call": "S00246",
+    "worker": 19,
+    "opened": 1792396232.1997738,
+    "closed": 1792396395.5816154,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00247",
+    "worker": 13,
+    "opened": 1792396236.343218,
+    "closed": 1792396383.3224719,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00248",
+    "worker": 24,
+    "opened": 1792396242.7457411,
+    "closed": 1792396339.0650477,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00249",
+    "worker": 26,
+    "opened": 1792396243.4925563,
+    "closed": 1792396374.818761,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00250",
+    "worker": 8,
+    "opened": 1792396251.7173703,
+    "closed": 1792396357.3651907,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00251",
+    "worker": 2,
+    "opened": 1792396264.362131,
+    "closed": 1792396362.5934234,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00252",
+    "worker": 10,
+    "opened": 1792396267.1611178,
+    "closed": 1792396409.5587413,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00253",
+    "worker": 1,
+    "opened": 1792396277.5010393,
+    "closed": 1792396440.3817134,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00254",
+    "worker": 7,
+    "opened": 1792396277.5901277,
+    "closed": 1792396511.1169553,
+    "types": [
+      "review"
+    ]
+  },
+  {
+    "call": "S00255",
+    "worker": 16,
+    "opened": 1792396277.8945498,
+    "closed": 1792396360.5100183,
+    "types": [
+      "extract"
+    ]
+  },
+  {
+    "call": "S00256",
+    "worker": 15,
+    "opened": 1792396284.6691585,
+    "closed": 1792396416.314616,
+    "types": [
+      "review"
+    ]
+  }
+]

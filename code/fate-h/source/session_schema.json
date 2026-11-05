@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "status": {"type": "string", "enum": ["continue", "completed", "blocked", "no_work"]},
+    "method_note": {"type": "string"}
+  },
+  "required": ["status", "method_note"],
+  "additionalProperties": false
+}

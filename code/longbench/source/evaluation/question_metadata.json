@@ -1,0 +1,627 @@
+{
+  "66ed3960821e116aacb1f616": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66fab4bfbb02136c067c754c": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3e604821e116aacb2fadf": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f3e473821e116aacb2fa73": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ec17e4821e116aacb1a6a7": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f2c44e821e116aacb2b826": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66efaf70821e116aacb234bd": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f590fa821e116aacb33f35": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66fba2bcbb02136c067c8112": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66ed4274821e116aacb1f8f1": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f5605a821e116aacb3381f": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f3c1c3821e116aacb2eaf6": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f26c5f821e116aacb2907c": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66fa7f1dbb02136c067c6e6b": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f28ede821e116aacb29a27": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f2e0bc821e116aacb2bf37": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66faa8efbb02136c067c7357": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f3c081821e116aacb2e9fa": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66fa190bbb02136c067c5d32": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f7aa19bb02136c067c327e": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "6704fe26bb02136c067ce670": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f2ad89821e116aacb2ac92": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66ebee0a5a08c7b9b35e1d05": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fab090bb02136c067c74e7": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66ed364d821e116aacb1f47e": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f8c6b4bb02136c067c4480": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66efa466821e116aacb23219": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "67009bd8bb02136c067caba9": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f2a7a9821e116aacb2a721": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f120a9821e116aacb26d02": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fcf2f2bb02136c067c9169": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f59d31821e116aacb340f6": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f78ecfbb02136c067c2f12": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f37eb9821e116aacb2d295": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66ee490e821e116aacb2149c": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fbab85bb02136c067c81dc": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f10d67821e116aacb268d0": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fb8633bb02136c067c800b": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66ee3c6d821e116aacb20f6f": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f0ed5a821e116aacb265ab": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f00f1a821e116aacb252cf": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66fd4f54bb02136c067c9987": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "6701cda0bb02136c067cb6eb": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f43414821e116aacb310a1": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "66f8c783bb02136c067c44b8": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f40b9c821e116aacb30a99": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "66ec5af0821e116aacb1ce41": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "670646aebb02136c067cf85a": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f3cca6821e116aacb2ef7c": {
+    "sub_domain": "Governmental",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f3e58c821e116aacb2fabc": {
+    "sub_domain": "Governmental",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66f55828821e116aacb3363e": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f97dc3bb02136c067c56c8": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "66f2cacb821e116aacb2ba50": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ee496a821e116aacb214d5": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f14c70821e116aacb271ee": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f7a96cbb02136c067c3255": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f535c5821e116aacb33168": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f3dd59821e116aacb2f6ba": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ed875e821e116aacb2023e": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66faac15bb02136c067c73f3": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f245cc821e116aacb28698": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f8c9febb02136c067c4511": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f2ad2b821e116aacb2ac0f": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fa415cbb02136c067c671c": {
+    "sub_domain": "Governmental",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66fb6d71bb02136c067c7c34": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3abe6821e116aacb2e1d2": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66ec09ec821e116aacb19620": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66eefe85821e116aacb228dc": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66ee4287821e116aacb21258": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fc05b6bb02136c067c88e4": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f41108821e116aacb30c41": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66fc0152bb02136c067c8826": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f4ce9e821e116aacb31731": {
+    "sub_domain": "Governmental",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "67062fbfbb02136c067cf66a": {
+    "sub_domain": "Multi-news",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f167c3821e116aacb274f4": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ee8bab821e116aacb21e44": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f97d7fbb02136c067c56b2": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66efa5ea821e116aacb23268": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66ec7ba6821e116aacb1d114": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f41e45821e116aacb30ec3": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3fb15821e116aacb303dc": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f3c806821e116aacb2ed77": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66fbe00fbb02136c067c84c8": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66fe81dcbb02136c067ca2de": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66eb873c5a08c7b9b35dd849": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f11349821e116aacb269e0": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66fa6867bb02136c067c6b3b": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "67078ecabb02136c067d0b89": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66ec1aef821e116aacb1aa1a": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f2a98a821e116aacb2a8bf": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "6704e10fbb02136c067ce1a0": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f379e8821e116aacb2d161": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ec21e6821e116aacb1b2d2": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f2adaf821e116aacb2aca9": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f41348821e116aacb30c89": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f599ef821e116aacb34099": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66eecc45821e116aacb225c3": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66ec356a821e116aacb1c22b": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3f46f821e116aacb2ff5d": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66ec0c4c821e116aacb1994a": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66ec0874821e116aacb194a4": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3c5f2821e116aacb2eccf": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f53ab2821e116aacb33299": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "medium"
+  },
+  "66fb6527bb02136c067c7b4f": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "6707b3cabb02136c067d1021": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f24538821e116aacb2865e": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66fa0d88bb02136c067c5a8a": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f947abbb02136c067c4ea6": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f50109821e116aacb31f16": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66ec0f7f821e116aacb19dde": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66ebf9bf5a08c7b9b35e1f85": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66fb5f73bb02136c067c7ae7": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3c1ab821e116aacb2ead1": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f6bcf3bb02136c067c2703": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f95126bb02136c067c5070": {
+    "sub_domain": "Academic",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f94f9ebb02136c067c4fde": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f3f947821e116aacb3029b": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "66f6b623bb02136c067c2646": {
+    "sub_domain": "Multi-news",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f2a557821e116aacb2a510": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f7c780bb02136c067c35e8": {
+    "sub_domain": "Financial",
+    "difficulty": "hard",
+    "length": "long"
+  },
+  "66f016e6821e116aacb25497": {
+    "sub_domain": "Legal",
+    "difficulty": "hard",
+    "length": "medium"
+  },
+  "66f96115bb02136c067c541c": {
+    "sub_domain": "Legal",
+    "difficulty": "easy",
+    "length": "short"
+  },
+  "66f61d7dbb02136c067c1802": {
+    "sub_domain": "Financial",
+    "difficulty": "easy",
+    "length": "long"
+  },
+  "66f3b843821e116aacb2e692": {
+    "sub_domain": "Governmental",
+    "difficulty": "hard",
+    "length": "short"
+  },
+  "66f3de02821e116aacb2f73b": {
+    "sub_domain": "Academic",
+    "difficulty": "hard",
+    "length": "short"
+  }
+}

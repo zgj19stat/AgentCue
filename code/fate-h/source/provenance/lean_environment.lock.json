@@ -1,0 +1,7 @@
+{
+  "version": "4.28.0",
+  "mathlib_revision": "8f9d9cff6bd728b17a24e163c9402775d9e6a365",
+  "mathlib_manifest_sha256": "a89b59a9c917d113c32b931cc82a6b919d50be80ec1a701612f571bcd34f245a",
+  "lean_toolchain_sha256": "db7bb24b756d745bbde83fe92718b51bd3625dae3701ba0f598d0eedcd3f3028",
+  "fingerprint": "c30cca6e4af687191d973c95db945d93de7aca66234603c31866a0357943aa28"
+}
