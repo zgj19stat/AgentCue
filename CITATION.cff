@@ -11,10 +11,12 @@ authors:
     given-names: Kejian
   - family-names: Zhang
     given-names: Sanguo
+  - family-names: Zhang
+    given-names: Zhi
   - family-names: Zhou
     given-names: Doudou
 repository-code: "https://github.com/zgj19stat/AgentCue"
-url: "https://arxiv.org/abs/2610.16621"
+url: "https://arxiv.org/abs/2610.16621v2"
 license: MIT
 preferred-citation:
   type: generic
@@ -27,11 +29,11 @@ preferred-citation:
     - family-names: Zhang
       given-names: Kejian
     - family-names: Zhang
-      given-names: Zhi
-    - family-names: Zhang
       given-names: Sanguo
+    - family-names: Zhang
+      given-names: Zhi
     - family-names: Zhou
       given-names: Doudou
   year: 2026
   doi: 10.48550/arXiv.2610.16621
-  url: "https://arxiv.org/abs/2610.16621"
+  url: "https://arxiv.org/abs/2610.16621v2"
