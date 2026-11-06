@@ -42,7 +42,7 @@ Both commands use the included numerical inputs. Model access is not needed. See
 ```bibtex
 @misc{zhu2026agentcue,
   title = {AgentCue: Statistical Summaries for Guiding Decentralized Multi-Agent Self-Organization},
-  author = {Guojun Zhu and Xinyou Chen and Kejian Zhang and Sanguo Zhang and Doudou Zhou},
+  author = {Guojun Zhu and Xinyou Chen and Kejian Zhang and Zhi Zhang and Sanguo Zhang and Doudou Zhou},
   year = {2026},
   eprint = {2610.16621},
   archivePrefix = {arXiv},
